@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ผลสลากกินแบ่งรัฐบาล — งวดล่าสุด</title>
+  <meta name="description" content="ผลสลากกินแบ่งรัฐบาลงวดล่าสุด อัปเดตเร็วจาก Sanook ยืนยันผลทางการจากกองสลาก (GLO)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>ผลสลากกินแบ่งรัฐบาล</h1>
+      <p id="draw-date" class="draw-date">กำลังโหลด…</p>
+      <p id="status-badge" class="badge badge--loading">กำลังโหลดผลรางวัล</p>
+    </header>
+
+    <div id="discrepancy-banner" class="banner banner--warning" hidden>
+      ⚠️ พบความไม่ตรงกันระหว่างแหล่งข้อมูล กรุณาตรวจสอบกับกองสลากอีกครั้ง
+    </div>
+
+    <div id="error-banner" class="banner banner--error" hidden>
+      ไม่สามารถโหลดผลรางวัลได้ กำลังลองใหม่…
+    </div>
+
+    <section id="hero" class="card card--hero" hidden>
+      <h2 class="card__label">รางวัลที่ 1</h2>
+      <p id="first-number" class="hero-number">——————</p>
+      <p id="first-amount" class="card__amount"></p>
+    </section>
+
+    <section id="minor-grid" class="grid" hidden>
+      <div class="card">
+        <h2 class="card__label">เลขหน้า 3 ตัว</h2>
+        <p id="front3" class="card__numbers"></p>
+        <p id="front3-amount" class="card__amount"></p>
+      </div>
+      <div class="card">
+        <h2 class="card__label">เลขท้าย 3 ตัว</h2>
+        <p id="back3" class="card__numbers"></p>
+        <p id="back3-amount" class="card__amount"></p>
+      </div>
+      <div class="card">
+        <h2 class="card__label">เลขท้าย 2 ตัว</h2>
+        <p id="last2" class="card__numbers"></p>
+        <p id="last2-amount" class="card__amount"></p>
+      </div>
+    </section>
+
+    <section id="extra-prizes" hidden>
+      <h2 class="section-title">รางวัลอื่น ๆ</h2>
+      <div id="extra-list"></div>
+    </section>
+
+    <footer class="footer">
+      <p id="updated-at"></p>
+      <p class="footer__note">
+        ข้อมูลเบื้องต้นจาก <a href="https://news.sanook.com/lotto/" rel="noopener">Sanook</a>
+        · ผลทางการจาก <a href="https://www.glo.or.th" rel="noopener">สำนักงานสลากกินแบ่งรัฐบาล</a>
+      </p>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

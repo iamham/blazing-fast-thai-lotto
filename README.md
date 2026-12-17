@@ -124,7 +124,7 @@ Every response carries a `Cache-Control` header computed from Bangkok time and r
 | COLD | latest expected draw is official | `s-maxage=3600, stale-while-revalidate=21600` |
 | Historical | `/api/draw` hits (immutable) | `s-maxage=86400, stale-while-revalidate=2592000` |
 
-`/api/draws` page 1 contains the newest draw, so it follows the HOT/COLD policy; deeper pages use COLD. Visitor traffic drives revalidation; `stale-while-revalidate` hides upstream latency. The cron in `vercel.json` (14:30 Bangkok on the 1st/16th) is optional cache warming only.
+`/api/draws` page 1 contains the newest draw, so it follows the HOT/COLD policy; deeper pages use COLD. Visitor traffic drives revalidation; `stale-while-revalidate` hides upstream latency. The cron in `vercel.json` (14:30 Bangkok on the 1st, 2nd, 16th and 17th, so draws moved by a day such as 2 Jan, 17 Jan, 2 May and 17 Dec 2026 are covered) is optional cache warming only. Draw dates always come from the sources, never from the schedule.
 
 ---
 
